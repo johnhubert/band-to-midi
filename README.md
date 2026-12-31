@@ -52,6 +52,8 @@ Good to know:
 You need Xcode 15 or later. Its Command Line Tools are enough if you don't run the tests (`xcode-select --install`).
 
 ```bash
+git clone https://github.com/johnhubert/band-to-midi.git
+cd band-to-midi
 ./scripts/build-app.sh
 ```
 
