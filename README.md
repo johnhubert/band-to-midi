@@ -8,7 +8,7 @@ It's free and open source. Songs are converted on your Mac and never leave it.
 
 You need a Mac with macOS 13 or later, with Apple silicon or an Intel processor. It works without GarageBand.
 
-1. Get the zip, from the Releases page if there is one or from your own [build](#build), and unzip it.
+1. Download the `Band-to-MIDI` zip from the [latest release](https://github.com/johnhubert/band-to-midi/releases/latest) and unzip it. You can also [build it yourself](#build).
 2. Move **Band to MIDI** to your Applications folder and open it.
 3. The first time, macOS blocks the app, because it isn't signed with a paid Apple developer account. Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. You only do this once.
 
